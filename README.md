@@ -1,0 +1,1 @@
+# Simulador-Impacto-LC-224-2025
